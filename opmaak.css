@@ -1,236 +1,162 @@
-/* ==========================================================================
-LumaDay - Algemeen Externe Opmaak (opmaak.css)
-========================================================================== */
-
-/* 1. Algemene basisopmaak van de pagina /
+/* =========================================
+Algemene opmaak van de hele website
+========================================= /
 body {
-background-color: #FBFBF9; / Cream achtergrond */
-color: #1C1917;
-font-family: 'Plus Jakarta Sans', sans-serif;
+background-color: #FBFBF9; /* Rustige crème achtergrond /
+color: #1C1917; /* Donkere tekstkleur /
+font-family: Arial, sans-serif;
 margin: 0;
 padding: 0;
-background-image: radial-gradient(#E7E5E4 0.75px, transparent 0.75px);
-background-size: 24px 24px;
-transition: background-color 0.3s ease, color 0.3s ease;
+line-height: 1.6;
 }
-
-.serif-heading {
-font-family: 'Instrument Serif', serif;
-}
-
-/* 🌙 DARK MODE STIJLEN (IDEE 2) */
-body.dark-mode {
-background-color: #121212;
-color: #E7E5E4;
-background-image: radial-gradient(#262626 0.75px, transparent 0.75px);
-}
-
-body.dark-mode header.top-header {
-background-color: rgba(24, 24, 27, 0.95);
-border-bottom-color: #27272A;
-}
-
-body.dark-mode nav ul.main-menu a {
-color: #A1A1AA;
-}
-
-body.dark-mode nav ul.main-menu a:hover {
-color: #FFFFFF;
-background-color: #27272A;
-}
-
-body.dark-mode .luma-card {
-background-color: #18181B;
-border-color: #27272A;
-color: #E7E5E4;
-}
-
-body.dark-mode .task-item {
-background-color: #27272A;
-border-color: #3F3F46;
-color: #E7E5E4;
-}
-
-body.dark-mode nav ul.main-menu li .dropdown {
-background-color: #18181B;
-border-color: #27272A;
-}
-
-body.dark-mode nav ul.main-menu li .dropdown a {
-color: #E7E5E4;
-}
-
-body.dark-mode nav ul.main-menu li .dropdown a:hover {
-background-color: #27272A;
-}
-
-body.dark-mode .fun-fact-box {
-background: linear-gradient(135deg, #18181B 0%, #27272A 100%);
-border-color: #27272A;
-}
-
-/* 2. Horizontale Navigatiebalk Bovenaan met Dropdown */
-header.top-header {
-background-color: rgba(255, 255, 255, 0.95);
-backdrop-filter: blur(8px);
+/* =========================================
+Bovenbalk en navigatiemenu met dropdown
+========================================= /
+header {
+background-color: #FFFFFF;
 border-bottom: 1px solid #E7E5E4;
-position: sticky;
-top: 0;
-z-index: 100;
+padding: 15px 20px;
 }
-
-.header-container {
-max-width: 1150px;
+.menu-balk {
+max-width: 900px;
 margin: 0 auto;
-padding: 1rem 1.5rem;
 display: flex;
-align-items: center;
 justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
 }
-
-nav ul.main-menu {
+.logo {
+font-size: 20px;
+font-weight: bold;
+color: #1C1917;
+text-decoration: none;
+}
+/* Hoofdmenu lijst naast elkaar zetten /
+nav ul {
 list-style-type: none;
 margin: 0;
 padding: 0;
 display: flex;
-flex-direction: row;
-align-items: center;
-gap: 0.5rem;
+gap: 10px;
 }
-
-nav ul.main-menu > li {
-position: relative;
+nav li {
+position: relative; /* Nodig om het dropdownmenu eronder te plaatsen /
 }
-
-nav ul.main-menu a {
+nav a {
 text-decoration: none;
-color: #57534E;
-font-weight: 600;
-font-size: 0.875rem;
-padding: 0.5rem 1rem;
-display: inline-block;
-border-radius: 9999px;
-transition: all 0.2s ease-in-out;
+color: #44403C;
+font-weight: bold;
+padding: 8px 14px;
+border-radius: 20px;
+display: block;
 }
-
-nav ul.main-menu a:hover {
+/* Kleur als je met de muis over een knop gaat /
+nav a:hover {
+background-color: #F3E1E1; /* Zachtroze /
 color: #1C1917;
-background-color: #F3E1E1; /* Zachtroze achtergrond bij hover */
 }
-
-nav ul.main-menu a.active {
+/* Knop van de pagina waar je nu op bent /
+nav a.actief {
 background-color: #1C1917;
-color: #FFFFFF !important;
+color: #FFFFFF;
 }
-
-/* Dropdown Menu */
-nav ul.main-menu li .dropdown {
+/* Dropdownmenu (standaard verborgen) /
+.dropdown {
 display: none;
 position: absolute;
 top: 100%;
 left: 0;
 background-color: #FFFFFF;
-min-width: 220px;
-box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
 border: 1px solid #E7E5E4;
-border-radius: 1rem;
-padding: 0.5rem;
-z-index: 200;
+border-radius: 12px;
+min-width: 210px;
+padding: 6px;
+box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
 }
-
-nav ul.main-menu li:hover .dropdown {
-display: flex;
-flex-direction: column;
-gap: 0.25rem;
+/* Laat dropdown zien als je met de muis over het menu-item gaat /
+nav li:hover .dropdown {
+display: block;
 }
-
-nav ul.main-menu li .dropdown a {
-color: #1C1917;
-border-radius: 0.5rem;
-padding: 0.5rem 0.75rem;
-width: 100%;
-box-sizing: border-box;
-font-weight: 500;
+.dropdown a:hover {
+background-color: #E1EFE6; /* Zachtgroen /
 }
-
-nav ul.main-menu li .dropdown a:hover {
-background-color: #E1EFE6;
+/* =========================================
+Hoofdinhoud en witte kaarten
+========================================= /
+main {
+max-width: 900px;
+margin: 30px auto;
+padding: 0 20px;
 }
-
-/* 3. Kaarten, Knoppen en Kaart-containers */
-.luma-card {
+.kaart {
 background-color: #FFFFFF;
 border: 1px solid #E7E5E4;
-border-radius: 1.5rem;
-padding: 1.5rem;
-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+border-radius: 18px;
+padding: 25px;
+margin-bottom: 25px;
 }
-
-.pill-btn {
-display: inline-flex;
-align-items: center;
-justify-content: center;
-border-radius: 9999px;
-font-weight: 600;
-cursor: pointer;
-transition: all 0.2s ease;
-border: 1px solid #D6D3D1;
-text-decoration: none;
+/* Gekleurde vakken voor extra opmaak /
+.vak-groen {
+background-color: #E1EFE6;
+border-radius: 14px;
+padding: 18px;
+margin-top: 15px;
 }
-
-.pill-btn:hover {
-transform: translateY(-2px);
-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+.vak-roze {
+background-color: #F3E1E1;
+border-radius: 14px;
+padding: 18px;
+margin-top: 15px;
 }
-
-.task-item {
-background-color: #F4F4EE;
+/* =========================================
+Afbeeldingen en YouTube video's
+========================================= /
+.afbeelding {
+max-width: 100%;
+height: auto;
+border-radius: 12px;
+display: block;
+margin: 15px 0;
 border: 1px solid #E7E5E4;
-border-radius: 1rem;
-padding: 0.75rem 1rem;
-display: flex;
-align-items: center;
-justify-content: space-between;
-transition: all 0.2s ease;
 }
-
-.task-item.done {
-opacity: 0.5;
-text-decoration: line-through;
-background-color: #E7E5E4;
+.video-vak iframe {
+width: 100%;
+max-width: 560px;
+height: 315px;
+border: none;
+border-radius: 12px;
+margin-top: 10px;
 }
-
-/* Fun fact styling */
-.fun-fact-box {
-background: linear-gradient(135deg, #FFFDF8 0%, #F4F4EE 100%);
-border: 1.5px solid #E1EFE6;
-}
-
-/* Quiz opties */
-.quiz-option {
+/* =========================================
+Knoppen voor de simpele quiz
+========================================= /
+.quiz-knop {
 display: block;
 width: 100%;
 text-align: left;
-padding: 0.6rem 1rem;
-border-radius: 0.75rem;
-border: 1px solid #E7E5E4;
-margin-top: 0.5rem;
-font-size: 0.85rem;
-background-color: #FAFAFA;
+padding: 10px 14px;
+margin-top: 8px;
+background-color: #FFFFFF;
+border: 1px solid #D6D3D1;
+border-radius: 10px;
 cursor: pointer;
-transition: all 0.2s;
+font-size: 14px;
 }
-
-body.dark-mode .quiz-option {
-background-color: #27272A;
-border-color: #3F3F46;
-color: #E7E5E4;
-}
-
-.quiz-option:hover {
+.quiz-knop:hover {
 background-color: #F3E1E1;
 }
-
-body.dark-mode .quiz-option:hover {
-background-color: #3F3F46;
+.quiz-uitkomst {
+margin-top: 12px;
+font-weight: bold;
+}
+/* =========================================
+Voettekst onderaan de pagina
+========================================= /
+footer {
+text-align: center;
+padding: 20px;
+color: #78716C;
+font-size: 14px;
+border-top: 1px solid #E7E5E4;
+margin-top: 40px;
 }
