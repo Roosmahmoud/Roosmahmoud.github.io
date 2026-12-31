@@ -112,7 +112,8 @@ margin-top: 15px;
 Afbeeldingen en YouTube video's
 ========================================= /
 .afbeelding {
-max-width: 100%;
+max-width: 50
+%;
 height: auto;
 border-radius: 12px;
 display: block;
