@@ -2,7 +2,7 @@
 Algemene opmaak van de hele website
 ========================================= */
 body {
-background-color: #FBFBF9; /* Rustige crème achtergrond */
+background-color: #EEF4F0; /* Rustige, lichte groene achtergrond */
 color: #1C1917; /* Donkere tekstkleur */
 font-family: Arial, sans-serif;
 margin: 0;
@@ -11,11 +11,10 @@ line-height: 1.6;
 }
 
 /* =========================================
-Bovenbalk en navigatiemenu met dropdown
+Donkergroene bovenbalk en navigatiemenu
 ========================================= */
 header {
-background-color: #FFFFFF;
-border-bottom: 1px solid #E7E5E4;
+background-color: #2D4F3E; /* Rustig donkergroen */
 padding: 15px 20px;
 }
 
@@ -31,7 +30,7 @@ flex-wrap: wrap;
 .logo {
 font-size: 20px;
 font-weight: bold;
-color: #1C1917;
+color: #FFFFFF; /* Witte tekst op donkergroene balk */
 text-decoration: none;
 }
 
@@ -50,7 +49,7 @@ position: relative; /* Nodig om het dropdownmenu eronder te plaatsen */
 
 nav a {
 text-decoration: none;
-color: #44403C;
+color: #FFFFFF; /* Witte menuknoppen */
 font-weight: bold;
 padding: 8px 14px;
 border-radius: 20px;
@@ -59,14 +58,14 @@ display: block;
 
 /* Kleur als je met de muis over een knop gaat */
 nav a:hover {
-background-color: #F3E1E1; /* Zachtroze */
-color: #1C1917;
+background-color: #436E59; /* Iets lichter groen bij hover */
+color: #FFFFFF;
 }
 
 /* Knop van de pagina waar je nu op bent */
 nav a.actief {
-background-color: #1C1917;
-color: #FFFFFF;
+background-color: #E1EFE6; /* Zacht lichtgroen */
+color: #1C3529; /* Donkergroene tekst */
 }
 
 /* Dropdownmenu (standaard verborgen) */
@@ -76,20 +75,26 @@ position: absolute;
 top: 100%;
 left: 0;
 background-color: #FFFFFF;
-border: 1px solid #E7E5E4;
+border: 1px solid #D6D3D1;
 border-radius: 12px;
 min-width: 210px;
 padding: 6px;
-box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
 }
 
-/* Laat dropdown zien als je met de muis over het menu-item gaat */
+/* Laat dropdown zien als je met de muis over Theorie gaat */
 nav li:hover .dropdown {
 display: block;
 }
 
+/* Tekst in het witte dropdownmenu donker maken */
+.dropdown a {
+color: #1C1917;
+}
+
 .dropdown a:hover {
-background-color: #E1EFE6; /* Zachtgroen */
+background-color: #E1EFE6;
+color: #1C1917;
 }
 
 /* =========================================
@@ -101,9 +106,19 @@ margin: 30px auto;
 padding: 0 20px;
 }
 
+/* Balkje met bijpassende afbeelding bovenaan elke pagina */
+.banner {
+width: 100%;
+height: 140px; /* Hoogte van het balkje */
+object-fit: cover; /* Snijdt het plaatje netjes bij zonder uit te rekken */
+border-radius: 14px; /* Ronde hoekjes */
+display: block;
+margin-bottom: 20px;
+}
+
 .kaart {
 background-color: #FFFFFF;
-border: 1px solid #E7E5E4;
+border: 1px solid #DCE5DF;
 border-radius: 18px;
 padding: 25px;
 margin-bottom: 25px;
@@ -125,11 +140,31 @@ margin-top: 15px;
 }
 
 /* =========================================
+Opmaak voor de tabel (Binair stelsel)
+========================================= */
+table {
+width: 100%;
+border-collapse: collapse; /* Zorgt voor nette enkele randjes */
+margin: 15px 0;
+}
+
+th, td {
+border: 1px solid #D6D3D1;
+padding: 10px;
+text-align: center;
+}
+
+th {
+background-color: #2D4F3E; /* Zelfde donkergroen als het menu */
+color: #FFFFFF;
+}
+
+/* =========================================
 Afbeeldingen en YouTube video's
 ========================================= */
 .afbeelding {
-max-width: 50%;
-height: 20%;
+max-width: 450px; /* Maximale breedte van gewone afbeeldingen */
+height: auto;
 border-radius: 12px;
 display: block;
 margin: 15px 0;
@@ -162,7 +197,7 @@ font-size: 14px;
 }
 
 .quiz-knop:hover {
-background-color: #F3E1E1;
+background-color: #E1EFE6;
 }
 
 .quiz-uitkomst {
@@ -176,8 +211,9 @@ Voettekst onderaan de pagina
 footer {
 text-align: center;
 padding: 20px;
-color: #78716C;
+color: #57534E;
 font-size: 14px;
-border-top: 1px solid #E7E5E4;
+border-top: 1px solid #D6E0DA;
 margin-top: 40px;
 }
+
