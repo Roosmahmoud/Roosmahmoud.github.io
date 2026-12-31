@@ -129,7 +129,7 @@ Afbeeldingen en YouTube video's
 ========================================= */
 .afbeelding {
 max-width: 50%;
-height: auto;
+height: 20%;
 border-radius: 12px;
 display: block;
 margin: 15px 0;
