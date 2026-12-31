@@ -1,22 +1,24 @@
 /* =========================================
 Algemene opmaak van de hele website
-========================================= /
+========================================= */
 body {
-background-color: #FBFBF9; /* Rustige crème achtergrond /
-color: #1C1917; /* Donkere tekstkleur /
+background-color: #FBFBF9; /* Rustige crème achtergrond */
+color: #1C1917; /* Donkere tekstkleur */
 font-family: Arial, sans-serif;
 margin: 0;
 padding: 0;
 line-height: 1.6;
 }
+
 /* =========================================
 Bovenbalk en navigatiemenu met dropdown
-========================================= /
+========================================= */
 header {
 background-color: #FFFFFF;
 border-bottom: 1px solid #E7E5E4;
 padding: 15px 20px;
 }
+
 .menu-balk {
 max-width: 900px;
 margin: 0 auto;
@@ -25,13 +27,15 @@ justify-content: space-between;
 align-items: center;
 flex-wrap: wrap;
 }
+
 .logo {
 font-size: 20px;
 font-weight: bold;
 color: #1C1917;
 text-decoration: none;
 }
-/* Hoofdmenu lijst naast elkaar zetten /
+
+/* Hoofdmenu lijst naast elkaar zetten */
 nav ul {
 list-style-type: none;
 margin: 0;
@@ -39,9 +43,11 @@ padding: 0;
 display: flex;
 gap: 10px;
 }
+
 nav li {
-position: relative; /* Nodig om het dropdownmenu eronder te plaatsen /
+position: relative; /* Nodig om het dropdownmenu eronder te plaatsen */
 }
+
 nav a {
 text-decoration: none;
 color: #44403C;
@@ -50,17 +56,20 @@ padding: 8px 14px;
 border-radius: 20px;
 display: block;
 }
-/* Kleur als je met de muis over een knop gaat /
+
+/* Kleur als je met de muis over een knop gaat */
 nav a:hover {
-background-color: #F3E1E1; /* Zachtroze /
+background-color: #F3E1E1; /* Zachtroze */
 color: #1C1917;
 }
-/* Knop van de pagina waar je nu op bent /
+
+/* Knop van de pagina waar je nu op bent */
 nav a.actief {
 background-color: #1C1917;
 color: #FFFFFF;
 }
-/* Dropdownmenu (standaard verborgen) /
+
+/* Dropdownmenu (standaard verborgen) */
 .dropdown {
 display: none;
 position: absolute;
@@ -73,21 +82,25 @@ min-width: 210px;
 padding: 6px;
 box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
 }
-/* Laat dropdown zien als je met de muis over het menu-item gaat /
+
+/* Laat dropdown zien als je met de muis over het menu-item gaat */
 nav li:hover .dropdown {
 display: block;
 }
+
 .dropdown a:hover {
-background-color: #E1EFE6; /* Zachtgroen /
+background-color: #E1EFE6; /* Zachtgroen */
 }
+
 /* =========================================
 Hoofdinhoud en witte kaarten
-========================================= /
+========================================= */
 main {
 max-width: 900px;
 margin: 30px auto;
 padding: 0 20px;
 }
+
 .kaart {
 background-color: #FFFFFF;
 border: 1px solid #E7E5E4;
@@ -95,30 +108,34 @@ border-radius: 18px;
 padding: 25px;
 margin-bottom: 25px;
 }
-/* Gekleurde vakken voor extra opmaak /
+
+/* Gekleurde vakken voor extra opmaak */
 .vak-groen {
 background-color: #E1EFE6;
 border-radius: 14px;
 padding: 18px;
 margin-top: 15px;
 }
+
 .vak-roze {
 background-color: #F3E1E1;
 border-radius: 14px;
 padding: 18px;
 margin-top: 15px;
 }
+
 /* =========================================
 Afbeeldingen en YouTube video's
-========================================= /
+========================================= */
 .afbeelding {
-max-width: 450px;
+max-width: 100%;
 height: auto;
 border-radius: 12px;
 display: block;
 margin: 15px 0;
 border: 1px solid #E7E5E4;
 }
+
 .video-vak iframe {
 width: 100%;
 max-width: 560px;
@@ -127,9 +144,10 @@ border: none;
 border-radius: 12px;
 margin-top: 10px;
 }
+
 /* =========================================
 Knoppen voor de simpele quiz
-========================================= /
+========================================= */
 .quiz-knop {
 display: block;
 width: 100%;
@@ -142,16 +160,19 @@ border-radius: 10px;
 cursor: pointer;
 font-size: 14px;
 }
+
 .quiz-knop:hover {
 background-color: #F3E1E1;
 }
+
 .quiz-uitkomst {
 margin-top: 12px;
 font-weight: bold;
 }
+
 /* =========================================
 Voettekst onderaan de pagina
-========================================= /
+========================================= */
 footer {
 text-align: center;
 padding: 20px;
