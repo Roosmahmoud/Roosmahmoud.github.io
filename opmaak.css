@@ -3,7 +3,7 @@ Algemene opmaak van de hele website
 ========================================= */
 body {
 background-color: #CECECE; /* Rustige, lichte groene achtergrond */
-color: #A7D1E0; /* Donkere tekstkleur */
+color: #383838; /* Donkere tekstkleur */
 font-family: Arial, sans-serif;
 margin: 0;
 padding: 0;
@@ -58,13 +58,13 @@ display: block;
 
 /* Kleur als je met de muis over een knop gaat */
 nav a:hover {
-background-color: #436E59; /* Iets lichter groen bij hover */
+background-color: #577196; /* Iets lichter groen bij hover */
 color: #FFFFFF;
 }
 
 /* Knop van de pagina waar je nu op bent */
 nav a.actief {
-background-color: #E1EFE6; /* Zacht lichtgroen */
+background-color: #F1E3DB; /* Zacht lichtgroen */
 color: #1C3529; /* Donkergroene tekst */
 }
 
