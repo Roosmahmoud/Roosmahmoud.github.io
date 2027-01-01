@@ -2,8 +2,8 @@
 Algemene opmaak van de hele website
 ========================================= */
 body {
-background-color: #DCE0CE; /* Rustige, lichte groene achtergrond */
-color: #1C1917; /* Donkere tekstkleur */
+background-color: #CECECE; /* Rustige, lichte groene achtergrond */
+color: #A7D1E0; /* Donkere tekstkleur */
 font-family: Arial, sans-serif;
 margin: 0;
 padding: 0;
@@ -14,7 +14,7 @@ line-height: 1.6;
 Donkergroene bovenbalk en navigatiemenu
 ========================================= */
 header {
-background-color: #2D4F3E; /* Rustig donkergroen */
+background-color: #96BAD2; /* Rustig donkergroen */
 padding: 15px 20px;
 }
 
@@ -30,7 +30,7 @@ flex-wrap: wrap;
 .logo {
 font-size: 20px;
 font-weight: bold;
-color: #FFFFFF; /* Witte tekst op donkergroene balk */
+color: #E9E9E9; /* Witte tekst op donkergroene balk */
 text-decoration: none;
 }
 
