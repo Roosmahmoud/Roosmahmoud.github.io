@@ -2,7 +2,7 @@
 Algemene opmaak van de hele website
 ========================================= */
 body {
-background-color: #CECECE; /* Rustige, lichte groene achtergrond */
+background-color: #CECECE; /* Rustige, lichte grijs achtergrond */
 color: #383838; /* Donkere tekstkleur */
 font-family: Arial, sans-serif;
 margin: 0;
@@ -11,10 +11,10 @@ line-height: 1.6;
 }
 
 /* =========================================
-Donkergroene bovenbalk en navigatiemenu
+blauw bovenbalk en navigatiemenu
 ========================================= */
 header {
-background-color: #96BAD2; /* Rustig donkergroen */
+background-color: #96BAD2; /* Rustig lichtblauw */
 padding: 15px 20px;
 }
 
@@ -30,7 +30,7 @@ flex-wrap: wrap;
 .logo {
 font-size: 20px;
 font-weight: bold;
-color: #E9E9E9; /* Witte tekst op donkergroene balk */
+color: #E9E9E9; /* neutraal grijs/wit tekst op blauwe balk */
 text-decoration: none;
 }
 
@@ -58,13 +58,13 @@ display: block;
 
 /* Kleur als je met de muis over een knop gaat */
 nav a:hover {
-background-color: #577196; /* Iets lichter groen bij hover */
+background-color: #577196; /* Iets donkere blauw bij hover */
 color: #FFFFFF;
 }
 
 /* Knop van de pagina waar je nu op bent */
 nav a.actief {
-background-color: #F1E3DB; /* Zacht lichtgroen */
+background-color: #F1E3DB; /* lichte, warme perzik- of crème-beige tint */
 color: #1C3529; /* Donkergroene tekst */
 }
 
